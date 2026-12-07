@@ -1,7 +1,7 @@
 # Family Movie Watchlist API
 
 My solution to the freeCodeCamp **Back-End Development and APIs** certification project
-[Build a Family Movie Watchlist API](https://www.freecodecamp.org/learn/back-end-development-and-apis-v9/lab-family-movie-watchlist-api/lab-family-movie-watchlist-api).
+[Build a Family Movie Watchlist API](https://www.freecodecamp.org/learn/back-end-development-and-apis-v9/lab-family-movie-watchlist-api/build-a-family-movie-watchlist-api).
 
 An Express 5 API with JWT authentication and role-based authorization. Parents can manage every family member's watchlist; children can read every watchlist but only change their own.
 
